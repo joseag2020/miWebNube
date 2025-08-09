@@ -1,0 +1,59 @@
+commit aac1ee2fec3a8ec1467eab8aabb43e08d0068b1b
+Author: jose arlex <arlex362@gmail.com>
+Date:   Sat Aug 9 01:08:29 2025 -0500
+
+    feat: agregar linea 2 archivo prueba html
+
+commit 2c773e1c0d92bb9e25f2b5a47d39fba08f7d09eb
+Author: jose arlex <arlex362@gmail.com>
+Date:   Sat Aug 9 00:55:17 2025 -0500
+
+    feat: agregar archivo prueba html
+
+commit ae6c93d5dfab19f180bf24c1874aa8b08550564d
+Author: jose arlex <arlex362@gmail.com>
+Date:   Sat Aug 9 00:49:57 2025 -0500
+
+    feat: agregar tercera linea de codigo en el archivo script.js
+
+commit a9aedb1b4247ecf98263a395a6c430bcd62b8853
+Author: jose arlex <arlex362@gmail.com>
+Date:   Sat Aug 9 00:36:39 2025 -0500
+
+    feat: agregar segundo linea de codigo en el archivo script.js
+
+commit 97faad9e6b9811250ab799278bdfe095a97ea6b6
+Author: jose arlex <arlex362@gmail.com>
+Date:   Tue Jul 29 19:52:01 2025 -0500
+
+    feat: agregar linea de codigo en scrit.js
+
+commit 246e7444d7773737153c674bf183d08554da4099
+Author: jose arlex <arlex362@gmail.com>
+Date:   Tue Jul 29 19:37:11 2025 -0500
+
+    feat: agregar index.js con linea de codigo
+
+commit b033f16f39576f6bbe93ad592b848af44799d6ac
+Author: jose arlex <arlex362@gmail.com>
+Date:   Mon Jul 28 23:38:41 2025 -0500
+
+    feat: Se agrega tercera linea de codigo archivo.txt
+
+commit 2e4aa24d2ff25c4ed02876ace2250e15467d3429
+Author: jose arlex <arlex362@gmail.com>
+Date:   Mon Jul 28 23:37:09 2025 -0500
+
+    feat: Se agrega segunda linea de codigo archivo.txt
+
+commit cbdf15101621ed329db14946619e177ed2ddf961
+Author: jose arlex <arlex362@gmail.com>
+Date:   Mon Jul 28 23:31:34 2025 -0500
+
+    feat: Se agrega primera linea de codigo archivo.txt
+
+commit b89dbb6ec9d3b4d90cd6f2592dc17d4b3f8f88d0
+Author: jose arlex <arlex362@gmail.com>
+Date:   Mon Jul 28 23:17:12 2025 -0500
+
+    feat: agregar archivo txt vacio
